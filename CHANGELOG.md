@@ -16,6 +16,7 @@ est désormais le seul récit de ce dépôt.
 ## [Unreleased]
 
 ### Modifié
+- Adresse du siège de l'association : 2 rue Maria Casarès, 69100 Villeurbanne (nouveau SIRET 488 930 819 00047).
 - `.gitignore` : toute variante `.env.*` est ignorée, sauf `.env.example`. Une copie de sauvegarde `.env.bak-*` porte les mêmes secrets que `.env` (règle de parc du 2026-11-03).
 
 ## [1.7.1] - 2026-10-31
